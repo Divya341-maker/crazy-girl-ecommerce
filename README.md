@@ -2,9 +2,6 @@
 
 **Crazy Girl** is a bold, edgy, and modern e-commerce platform specifically for **women's fashion**, designed with a unique **Brutalist UI** aesthetic. It features high-contrast designs, neon accents, and a seamless shopping experience for the modern woman.
 
-## 🔗 Live Demo
-Check out the live website here: **[Visit Crazy Girl Store](https://vidhya.pythonanywhere.com)**
-
 ---
 
 ## ✨ Features
@@ -34,7 +31,7 @@ To run this project locally, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/vidhya-102003/crazy-girl-ecommerce.git
+   git clone https://github.com/Divya341-maker/crazy-girl-ecommerce.git
    cd crazy-girl-ecommerce
    ```
 
@@ -71,4 +68,4 @@ This project is for educational purposes. Feel free to use and modify it!
 
 ---
 
-**Developed with 🖤 by [VIDHYA]**
+**Developed with 🖤 by [DIVYA K S]**
